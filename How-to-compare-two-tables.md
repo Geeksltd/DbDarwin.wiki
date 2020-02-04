@@ -2,7 +2,7 @@ Version 1.0.0
 
 Added two buttons to compare data and compare schema
 
-# What are the schemas compared? 
+# What objects checked for comparison? 
 
 1. new or removed tables 
 2. new or removed columns
